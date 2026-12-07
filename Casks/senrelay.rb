@@ -1,6 +1,6 @@
 cask "senrelay" do
-  version "1.0.0-beta.6"
-  sha256 "0064b908a0573102eb02ae123e0ad250bd8b8118dc7dff7017e8217c9f1ed152"
+  version "1.0.0-beta.8"
+  sha256 "35807e588f5dd301d781cf493886d1fc4191a5c2499588e56089c3b27068c352"
 
   url "https://github.com/qingsongcui/ContextCore/releases/download/v#{version}/Senrelay-macOS.zip",
       verified: "github.com/qingsongcui/ContextCore/"
